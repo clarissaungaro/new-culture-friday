@@ -1,19 +1,31 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About — New Culture Friday</title>
+
+  <title data-en="About — New Culture Friday"
+         data-it="Il progetto — New Culture Friday">
+    About — New Culture Friday
+  </title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+
   <link rel="stylesheet" href="../mystyle.css">
 </head>
 
 <body>
 
   <!-- ========== HEADER ========== -->
+
   <header id="top">
+
     <p class="brand">NEW CULTURE FRIDAY</p>
 
     <nav>
@@ -24,59 +36,107 @@
       </ul>
     </nav>
 
-    <div class="hero">
-      <h1 data-i18n="title">About the project</h1>
-      <p class="tagline" data-i18n="tagline">One platform. One weekly drop. Endless new obsessions.</p>
-
-      <div class="lang-switch">
-        <button type="button" id="btn-en" class="active">EN</button>
-        <button type="button" id="btn-it">IT</button>
-      </div>
+    <div class="lang-switch">
+      <button type="button" id="btn-en" aria-pressed="true">EN</button>
+      <button type="button" id="btn-it" aria-pressed="false">IT</button>
     </div>
+
+    <div class="hero">
+
+      <h1 data-i18n="title">About the project</h1>
+
+      <p class="tagline" data-i18n="tagline">
+        One platform. One weekly drop. Endless new obsessions.
+      </p>
+
+    </div>
+
   </header>
 
   <main>
 
     <!-- ========== MANIFESTO ========== -->
+
     <section id="manifesto" class="about-text">
-      <h2 data-i18n="manifesto_title">Less scrolling, more discovering.</h2>
-      <p data-i18n="manifesto_p1">New Culture Friday is a digital editorial platform that curates the latest discoveries across pop culture: emerging artists, new music, films, TV series, books, fashion trends and internet phenomena.</p>
-      <p data-i18n="manifesto_p2">Designed for a digitally connected Gen Z audience, it simplifies cultural discovery in an oversaturated digital environment.</p>
+
+      <h2 data-i18n="manifesto_title">
+        Less scrolling, more discovering.
+      </h2>
+
+      <p data-i18n="manifesto_p1">
+        New Culture Friday is a digital editorial platform that curates
+        the latest discoveries across pop culture: emerging artists,
+        new music, films, TV series, books, fashion trends and internet phenomena.
+      </p>
+
+      <p data-i18n="manifesto_p2">
+        Designed for a digitally connected Gen Z audience,
+        it simplifies cultural discovery in an oversaturated digital environment.
+      </p>
+
     </section>
 
     <!-- ========== HOW IT WORKS ========== -->
+
     <section id="how">
+
       <h2 data-i18n="how_title">How it works</h2>
 
       <div class="steps">
+
         <article class="step">
+
           <p class="label" data-i18n="step1_label">Step 01</p>
+
           <h3 data-i18n="step1_title">We scout</h3>
-          <p data-i18n="step1_text">We follow music, screens, shelves, runways and feeds so you don’t have to.</p>
+
+          <p data-i18n="step1_text">
+            We follow music, screens, shelves, runways and feeds
+            so you don’t have to.
+          </p>
+
         </article>
 
         <article class="step">
+
           <p class="label" data-i18n="step2_label">Step 02</p>
+
           <h3 data-i18n="step2_title">We select</h3>
-          <p data-i18n="step2_text">Only what deserves your attention makes it into the weekly edit.</p>
+
+          <p data-i18n="step2_text">
+            Only what deserves your attention makes it into the weekly edit.
+          </p>
+
         </article>
 
         <article class="step">
+
           <p class="label" data-i18n="step3_label">Step 03</p>
+
           <h3 data-i18n="step3_title">You discover</h3>
-          <p data-i18n="step3_text">Every Friday, one curated drop lands in your inbox and on your feed.</p>
+
+          <p data-i18n="step3_text">
+            Every Friday, one curated drop lands in your inbox and on your feed.
+          </p>
+
         </article>
+
       </div>
+
     </section>
 
   </main>
 
   <!-- ========== FOOTER ========== -->
+
   <footer>
+
     <p data-i18n="footer_1">Stay curious. Stay in the loop.</p>
     <p data-i18n="footer_2">See you next Friday.</p>
+
   </footer>
 
-  <script src="../js/about.js"></script>
+  <script src="../js/language.js"></script>
+
 </body>
 </html>

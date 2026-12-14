@@ -1,5 +1,6 @@
+
 // ---------- 1. TRANSLATIONS ----------
-// One object with two languages. Each key matches a data-i18n attribute in the HTML.
+
 const translations = {
   en: {
     nav_home: "Home",
@@ -23,6 +24,7 @@ const translations = {
     footer_1: "Stay curious. Stay in the loop.",
     footer_2: "See you next Friday."
   },
+
   it: {
     nav_home: "Home",
     nav_manifesto: "Manifesto",
@@ -47,43 +49,102 @@ const translations = {
   }
 };
 
-// ---------- 2. FUNCTION THAT CHANGES THE LANGUAGE ----------
+// ---------- 2. CHANGE LANGUAGE ----------
+
 function setLanguage(lang) {
-  // change the lang attribute of the page
+
+  if (lang !== "en" && lang !== "it") {
+    lang = "en";
+  }
+
   document.documentElement.lang = lang;
 
-  // replace the text of every element that has a data-i18n attribute
+  // Translate dictionary-based elements
   document.querySelectorAll("[data-i18n]").forEach(function (element) {
-    const key = element.getAttribute("data-i18n");
-    element.textContent = translations[lang][key];
+    const key = element.dataset.i18n;
+    const translation = translations[lang][key];
+
+    if (translation !== undefined) {
+      element.textContent = translation;
+    }
   });
 
-  // highlight the active button
-  document.getElementById("btn-en").classList.toggle("active", lang === "en");
-  document.getElementById("btn-it").classList.toggle("active", lang === "it");
+  // Translate English and Italian text
+  document.querySelectorAll("[data-en][data-it]").forEach(function (element) {
+    element.textContent = element.dataset[lang];
+  });
 
-  // remember the choice in the browser
+  // Translate form placeholders
+  document.querySelectorAll("[data-placeholder-en][data-placeholder-it]").forEach(function (element) {
+    element.placeholder = lang === "it"
+      ? element.dataset.placeholderIt
+      : element.dataset.placeholderEn;
+  });
+
+  // Translate image alternative text
+  document.querySelectorAll("[data-alt-en][data-alt-it]").forEach(function (element) {
+    element.alt = lang === "it"
+      ? element.dataset.altIt
+      : element.dataset.altEn;
+  });
+
+  // Translate page metadata
+  document.querySelectorAll("[data-content-en][data-content-it]").forEach(function (element) {
+    element.content = lang === "it"
+      ? element.dataset.contentIt
+      : element.dataset.contentEn;
+  });
+
+  // Highlight the active language button
+  const btnEn = document.getElementById("btn-en");
+  const btnIt = document.getElementById("btn-it");
+
+  if (btnEn) {
+    btnEn.classList.toggle("active", lang === "en");
+    btnEn.setAttribute("aria-pressed", lang === "en");
+  }
+
+  if (btnIt) {
+    btnIt.classList.toggle("active", lang === "it");
+    btnIt.setAttribute("aria-pressed", lang === "it");
+  }
+
+  // Remember the selected language
   try {
     localStorage.setItem("ncf-lang", lang);
   } catch (error) {
-    // if storage is not available, nothing happens
+    // Storage is not available
   }
 }
 
-// ---------- 3. BUTTONS ----------
-document.getElementById("btn-en").addEventListener("click", function () {
-  setLanguage("en");
-});
+// ---------- 3. INITIALIZATION ----------
 
-document.getElementById("btn-it").addEventListener("click", function () {
-  setLanguage("it");
-});
+document.addEventListener("DOMContentLoaded", function () {
 
-// ---------- 4. LANGUAGE AT PAGE LOAD ----------
-let savedLanguage = "en";
-try {
-  savedLanguage = localStorage.getItem("ncf-lang") === "it" ? "it" : "en";
-} catch (error) {
-  savedLanguage = "en";
-}
-setLanguage(savedLanguage);
+  const btnEn = document.getElementById("btn-en");
+  const btnIt = document.getElementById("btn-it");
+
+  if (btnEn) {
+    btnEn.addEventListener("click", function () {
+      setLanguage("en");
+    });
+  }
+
+  if (btnIt) {
+    btnIt.addEventListener("click", function () {
+      setLanguage("it");
+    });
+  }
+
+  let savedLanguage = "en";
+
+  try {
+    savedLanguage = localStorage.getItem("ncf-lang") === "it"
+      ? "it"
+      : "en";
+  } catch (error) {
+    savedLanguage = "en";
+  }
+
+  setLanguage(savedLanguage);
+});

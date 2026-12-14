@@ -6,199 +6,383 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>The Weekly Edit — New Culture Friday</title>
+  <title data-en="The Weekly Edit — New Culture Friday"
+         data-it="La selezione settimanale — New Culture Friday">
+    The Weekly Edit — New Culture Friday
+  </title>
 
   <meta name="description"
-    content="Explore the weekly cultural selections by New Culture Friday.">
+        content="Explore the weekly cultural selections by New Culture Friday."
+        data-content-en="Explore the weekly cultural selections by New Culture Friday."
+        data-content-it="Esplora le selezioni culturali settimanali di New Culture Friday.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap"
-    rel="stylesheet">
+        rel="stylesheet">
 
   <link rel="stylesheet" href="../mystyle.css">
 </head>
 
 <body class="editorial-page">
 
+  <!-- ========== HEADER ========== -->
+
   <header id="top">
+
     <p class="brand">NEW CULTURE FRIDAY</p>
 
     <nav>
       <ul>
         <li><a href="../index.html">Home</a></li>
-        <li><a href="../index.html#this-week">This week</a></li>
-        <li><a href="../index.html#sections">Sections</a></li>
-        <li><a href="about.html">Our story</a></li>
+
+        <li><a href="../index.html#this-week"
+          data-en="This week"
+          data-it="Questa settimana">This week</a></li>
+
+        <li><a href="../index.html#sections"
+          data-en="Sections"
+          data-it="Rubriche">Sections</a></li>
+
+        <li><a href="about.html"
+          data-en="Our story"
+          data-it="La nostra storia">Our story</a></li>
+
         <li><a href="../index.html#newsletter">Newsletter</a></li>
       </ul>
     </nav>
 
+    <div class="lang-switch">
+      <button type="button" id="btn-en" aria-pressed="true">EN</button>
+      <button type="button" id="btn-it" aria-pressed="false">IT</button>
+    </div>
+
     <div class="hero">
-      <h1>The Weekly Edit.</h1>
-      <p class="tagline">Everything worth discovering.</p>
-      <p class="issue">Issue 001 · The cultural selection</p>
+
+      <h1 data-en="The Weekly Edit."
+          data-it="La selezione settimanale.">
+        The Weekly Edit.
+      </h1>
+
+      <p class="tagline"
+         data-en="Everything worth discovering."
+         data-it="Tutto ciò che vale la pena scoprire.">
+        Everything worth discovering.
+      </p>
+
+      <p class="issue"
+         data-en="Issue 001 · The cultural selection"
+         data-it="Numero 001 · La selezione culturale">
+        Issue 001 · The cultural selection
+      </p>
+
     </div>
   </header>
 
   <main class="weekly-edit">
 
-    <!-- MUSIC -->
+    <!-- ========== MUSIC ========== -->
+
     <section class="editorial-section" id="on-repeat">
-      <p class="label">01 / MUSIC</p>
+
+      <p class="label"
+         data-en="01 / MUSIC"
+         data-it="01 / MUSICA">01 / MUSIC</p>
+
       <h2>On Repeat</h2>
 
       <img src="../imgs/music.jpg"
-        alt="Crowd at a music concert" loading="lazy">
+           alt="Crowd at a music concert"
+           data-alt-en="Crowd at a music concert"
+           data-alt-it="Pubblico a un concerto musicale"
+           loading="lazy">
 
-      <h3>Your next favorite sound.</h3>
+      <h3 data-en="Your next favorite sound."
+          data-it="Il tuo prossimo sound preferito.">
+        Your next favorite sound.
+      </h3>
 
-      <p>Discover new music, emerging artists and playlists
-        to soundtrack your week.</p>
+      <p data-en="Discover new music, emerging artists and playlists to soundtrack your week."
+         data-it="Scopri nuova musica, artisti emergenti e playlist che accompagneranno la tua settimana.">
+        Discover new music, emerging artists and playlists
+        to soundtrack your week.
+      </p>
 
       <a class="button"
-        href="https://open.spotify.com/playlist/37i9dQZF1DX4JAvHpjipBk"
-        target="_blank" rel="noopener">
+         href="https://open.spotify.com/playlist/37i9dQZF1DX4JAvHpjipBk"
+         target="_blank" rel="noopener"
+         data-en="Listen on Spotify"
+         data-it="Ascolta su Spotify">
         Listen on Spotify
       </a>
+
     </section>
 
-    <!-- CINEMA -->
+    <!-- ========== CINEMA ========== -->
+
     <section class="editorial-section" id="on-screen">
-      <p class="label">02 / SCREEN</p>
+
+      <p class="label"
+         data-en="02 / SCREEN"
+         data-it="02 / CINEMA E TV">02 / SCREEN</p>
+
       <h2>On Screen</h2>
 
       <img src="../imgs/screen.jpg"
-        alt="Cinema screen in a dark theater" loading="lazy">
+           alt="Cinema screen in a dark theater"
+           data-alt-en="Cinema screen in a dark theater"
+           data-alt-it="Schermo cinematografico in una sala buia"
+           loading="lazy">
 
-      <h3>Add it to your watchlist.</h3>
+      <h3 data-en="Add it to your watchlist."
+          data-it="Aggiungilo alla tua lista.">
+        Add it to your watchlist.
+      </h3>
 
-      <p>Discover films, television series and stories
-        worth watching.</p>
+      <p data-en="Discover films, television series and stories worth watching."
+         data-it="Scopri film, serie televisive e storie che vale la pena guardare.">
+        Discover films, television series and stories
+        worth watching.
+      </p>
 
-      <a class="button" href="https://letterboxd.com/"
-        target="_blank" rel="noopener">
+      <a class="button"
+         href="https://letterboxd.com/"
+         target="_blank" rel="noopener"
+         data-en="Explore on Letterboxd"
+         data-it="Esplora su Letterboxd">
         Explore on Letterboxd
       </a>
+
     </section>
 
-    <!-- BOOKS -->
+    <!-- ========== BOOKS ========== -->
+
     <section class="editorial-section" id="on-the-shelf">
-      <p class="label">03 / BOOKS</p>
+
+      <p class="label"
+         data-en="03 / BOOKS"
+         data-it="03 / LIBRI">03 / BOOKS</p>
+
       <h2>On the Shelf</h2>
+
       <img src="../imgs/shelf.jpg"
-  alt="A selection of books"
-  loading="lazy">
+           alt="A selection of books"
+           data-alt-en="A selection of books"
+           data-alt-it="Una selezione di libri"
+           loading="lazy">
 
-      <h3>Your next favorite read.</h3>
+      <h3 data-en="Your next favorite read."
+          data-it="La tua prossima lettura preferita.">
+        Your next favorite read.
+      </h3>
 
-      <p>From contemporary fiction to cultural essays,
-        discover books worth adding to your reading list.</p>
+      <p data-en="From contemporary fiction to cultural essays, discover books worth adding to your reading list."
+         data-it="Dalla narrativa contemporanea ai saggi culturali, scopri i libri da aggiungere alla tua lista di lettura.">
+        From contemporary fiction to cultural essays,
+        discover books worth adding to your reading list.
+      </p>
 
-      <a class="button" href="https://www.goodreads.com/"
-        target="_blank" rel="noopener">
+      <a class="button"
+         href="https://www.goodreads.com/"
+         target="_blank" rel="noopener"
+         data-en="Explore books"
+         data-it="Scopri i libri">
         Explore books
       </a>
+
     </section>
 
-    <!-- PEOPLE -->
+    <!-- ========== PEOPLE ========== -->
+
     <section class="editorial-section" id="the-it-list">
-      <p class="label">04 / PEOPLE</p>
+
+      <p class="label"
+         data-en="04 / PEOPLE"
+         data-it="04 / PERSONAGGI">04 / PEOPLE</p>
+
       <h2>The It List</h2>
 
       <img src="../imgs/people.jpg"
-        alt="Street style portrait" loading="lazy">
+           alt="Street style portrait"
+           data-alt-en="Street style portrait"
+           data-alt-it="Ritratto di street style"
+           loading="lazy">
 
-      <h3>Meet the people shaping culture.</h3>
+      <h3 data-en="Meet the people shaping culture."
+          data-it="Incontra le personalità che influenzano la cultura.">
+        Meet the people shaping culture.
+      </h3>
 
-      <p>Artists, creators, It Girls and cultural personalities
-        bringing something new to the conversation.</p>
+      <p data-en="Artists, creators, It Girls and cultural personalities bringing something new to the conversation."
+         data-it="Artisti, creator, It Girls e personalità culturali che portano nuove prospettive nel dibattito contemporaneo.">
+        Artists, creators, It Girls and cultural personalities
+        bringing something new to the conversation.
+      </p>
+
     </section>
 
-    <!-- TRENDS -->
+    <!-- ========== TRENDS ========== -->
+
     <section class="editorial-section" id="trend-alert">
-      <p class="label">05 / TRENDS</p>
+
+      <p class="label"
+         data-en="05 / TRENDS"
+         data-it="05 / TENDENZE">05 / TRENDS</p>
+
       <h2>Trend Alert</h2>
 
       <img src="../imgs/trends.jpg"
-        alt="Colorful fashion accessories" loading="lazy">
+           alt="Colorful fashion accessories"
+           data-alt-en="Colorful fashion accessories"
+           data-alt-it="Accessori di moda colorati"
+           loading="lazy">
 
-      <h3>What's in right now?</h3>
+      <h3 data-en="What's in right now?"
+          data-it="Quali sono le tendenze del momento?">
+        What's in right now?
+      </h3>
 
-      <p>Explore emerging aesthetics, fashion, beauty
-        and lifestyle trends.</p>
+      <p data-en="Explore emerging aesthetics, fashion, beauty and lifestyle trends."
+         data-it="Esplora nuove estetiche e tendenze nel mondo della moda, del beauty e del lifestyle.">
+        Explore emerging aesthetics, fashion, beauty
+        and lifestyle trends.
+      </p>
+
     </section>
 
-    <!-- EMERGING TALENT -->
+    <!-- ========== EMERGING TALENT ========== -->
+
     <section class="editorial-section" id="under-the-radar">
-      <p class="label">06 / DISCOVERY</p>
+
+      <p class="label"
+         data-en="06 / DISCOVERY"
+         data-it="06 / SCOPERTE">06 / DISCOVERY</p>
+
       <h2>Under the Radar</h2>
+
       <img src="../imgs/radar.jpg"
-  alt="Emerging creative talent"
-  loading="lazy">
+           alt="Emerging creative talent"
+           data-alt-en="Emerging creative talent"
+           data-alt-it="Talento creativo emergente"
+           loading="lazy">
 
-      <h3>Discover tomorrow's culture.</h3>
+      <h3 data-en="Discover tomorrow's culture."
+          data-it="Scopri la cultura di domani.">
+        Discover tomorrow's culture.
+      </h3>
 
-      <p>A space for emerging musicians, independent designers
-        and creatives worth discovering.</p>
+      <p data-en="A space for emerging musicians, independent designers and creatives worth discovering."
+         data-it="Uno spazio dedicato a musicisti emergenti, designer indipendenti e creativi che vale la pena scoprire.">
+        A space for emerging musicians, independent designers
+        and creatives worth discovering.
+      </p>
+
     </section>
 
-    <!-- INTERNET -->
+    <!-- ========== INTERNET ========== -->
+
     <section class="editorial-section" id="internet">
+
       <p class="label">07 / INTERNET</p>
+
       <h2>Internet Made Me Do It</h2>
+
       <img src="../imgs/internet.jpg"
-  alt="Digital collage inspired by internet culture"
-  loading="lazy">
+           alt="Digital collage inspired by internet culture"
+           data-alt-en="Digital collage inspired by internet culture"
+           data-alt-it="Collage digitale ispirato alla cultura di Internet"
+           loading="lazy">
 
-      <h3>The internet is talking.</h3>
+      <h3 data-en="The internet is talking."
+          data-it="Internet ne parla.">
+        The internet is talking.
+      </h3>
 
-      <p>Discover the memes, viral moments and digital
-        conversations shaping contemporary culture.</p>
+      <p data-en="Discover the memes, viral moments and digital conversations shaping contemporary culture."
+         data-it="Scopri i meme, i momenti virali e le conversazioni digitali che influenzano la cultura contemporanea.">
+        Discover the memes, viral moments and digital
+        conversations shaping contemporary culture.
+      </p>
 
       <a class="button"
-        href="https://vm.tiktok.com/ZGd4sHMgx/"
-        target="_blank" rel="noopener">
+         href="https://vm.tiktok.com/ZGd4sHMgx/"
+         target="_blank" rel="noopener"
+         data-en="Watch on TikTok"
+         data-it="Guarda su TikTok">
         Watch on TikTok
       </a>
+
     </section>
 
-    <!-- WEEKLY OBSESSION -->
+    <!-- ========== WEEKLY OBSESSION ========== -->
+
     <section class="editorial-section" id="current-obsession">
-      <p class="label">08 / EDITOR'S PICK</p>
+
+      <p class="label"
+         data-en="08 / EDITOR'S PICK"
+         data-it="08 / SCELTA DELLA REDAZIONE">
+        08 / EDITOR'S PICK
+      </p>
+
       <h2>Current Obsession</h2>
+
       <img src="../imgs/obsession.jpg"
-  alt="A selection of current cultural favorites"
-  loading="lazy">
+           alt="A selection of current cultural favorites"
+           data-alt-en="A selection of current cultural favorites"
+           data-alt-it="Una selezione delle passioni culturali del momento"
+           loading="lazy">
 
-      <h3>Something worth obsessing over.</h3>
+      <h3 data-en="Something worth obsessing over."
+          data-it="Una nuova passione da scoprire.">
+        Something worth obsessing over.
+      </h3>
 
-      <p>Our weekly cultural highlight, selected from
-        across music, fashion, cinema and internet culture.</p>
+      <p data-en="Our weekly cultural highlight, selected from across music, fashion, cinema and internet culture."
+         data-it="La nostra scoperta culturale della settimana, selezionata tra musica, moda, cinema e cultura digitale.">
+        Our weekly cultural highlight, selected from
+        across music, fashion, cinema and internet culture.
+      </p>
 
       <a class="button"
-        href="https://youtu.be/wl7uj7n7DoY"
-        target="_blank" rel="noopener">
+         href="https://youtu.be/wl7uj7n7DoY"
+         target="_blank" rel="noopener"
+         data-en="Watch on YouTube"
+         data-it="Guarda su YouTube">
         Watch on YouTube
       </a>
+
     </section>
 
     <p>
-      <a class="button" href="../index.html#sections">
+      <a class="button"
+         href="../index.html#sections"
+         data-en="Back to all sections"
+         data-it="Torna a tutte le rubriche">
         Back to all sections
       </a>
     </p>
 
   </main>
 
-  <footer>
-    <p>Stay curious. Stay in the loop.</p>
-    <p>See you next Friday.</p>
+  <!-- ========== FOOTER ========== -->
 
-    <a href="#top">Back to top ↑</a>
+  <footer>
+
+    <p data-i18n="footer_1">Stay curious. Stay in the loop.</p>
+    <p data-i18n="footer_2">See you next Friday.</p>
+
+    <a href="#top"
+       data-en="Back to top ↑"
+       data-it="Torna in alto ↑">
+      Back to top ↑
+    </a>
+
     <a href="../index.html">Home</a>
+
   </footer>
+
+  <script src="../js/language.js"></script>
 
 </body>
 </html>

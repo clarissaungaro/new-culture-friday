@@ -1,11 +1,21 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>New Culture Friday — Your Weekly Culture Fix</title>
-  <meta name="description" content="A weekly curated edit of new music, films, series, books, fashion trends and internet phenomena. Every Friday.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <title data-en="New Culture Friday — Your Weekly Culture Fix"
+         data-it="New Culture Friday — La tua dose settimanale di cultura">
+    New Culture Friday — Your Weekly Culture Fix
+  </title>
+
+  <meta name="description"
+        content="A weekly curated edit of new music, films, series, books, fashion trends and internet phenomena. Every Friday."
+        data-content-en="A weekly curated edit of new music, films, series, books, fashion trends and internet phenomena. Every Friday."
+        data-content-it="Una selezione settimanale di nuova musica, film, serie, libri, tendenze moda e fenomeni internet. Ogni venerdì.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="mystyle.css">
@@ -14,180 +24,390 @@
 <body>
 
   <!-- ========== HEADER + HERO ========== -->
+
   <header id="top">
     <p class="brand">NEW CULTURE FRIDAY</p>
 
     <nav>
       <ul>
-        <li><a href="#this-week">This week</a></li>
-        <li><a href="#sections">Sections</a></li>
-                <li><a href="#video">Watch</a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="#this-week"
+          data-en="This week"
+          data-it="Questa settimana">This week</a></li>
+
+        <li><a href="#sections"
+          data-en="Sections"
+          data-it="Rubriche">Sections</a></li>
+
+        <li><a href="#video"
+          data-en="Watch"
+          data-it="Guarda">Watch</a></li>
+
+        <li><a href="#about"
+          data-en="About"
+          data-it="Il progetto">About</a></li>
+
         <li><a href="#newsletter">Newsletter</a></li>
-                <li><a href="pages/about.html">Our story</a></li>
+
+        <li><a href="pages/about.html"
+          data-en="Our story"
+          data-it="La nostra storia">Our story</a></li>
       </ul>
     </nav>
 
+    <div class="lang-switch">
+      <button type="button" id="btn-en" aria-pressed="true">EN</button>
+      <button type="button" id="btn-it" aria-pressed="false">IT</button>
+    </div>
+
     <div class="hero">
-      <h1>Your weekly culture fix.</h1>
-      <p class="tagline">Because there’s always something new to obsess over.</p>
-      <p class="issue">Issue 001 · Fashion · Music · Culture</p>
-      <a class="button" href="#newsletter">I’m in</a>
+
+      <h1 data-en="Your weekly culture fix."
+          data-it="La tua dose settimanale di cultura.">
+        Your weekly culture fix.
+      </h1>
+
+      <p class="tagline"
+         data-en="Because there’s always something new to obsess over."
+         data-it="Perché c’è sempre una nuova passione da scoprire.">
+        Because there’s always something new to obsess over.
+      </p>
+
+      <p class="issue"
+         data-en="Issue 001 · Fashion · Music · Culture"
+         data-it="Numero 001 · Moda · Musica · Cultura">
+        Issue 001 · Fashion · Music · Culture
+      </p>
+
+      <a class="button" href="#newsletter"
+         data-en="I’m in"
+         data-it="Ci sto">I’m in</a>
+
     </div>
   </header>
 
   <main>
 
-        <!-- ========== THIS WEEK ========== -->
+    <!-- ========== THIS WEEK ========== -->
+
     <section id="this-week">
-      <h2>What’s in this week?</h2>
+
+      <h2 data-en="What’s in this week?"
+          data-it="Le novità della settimana">
+        What’s in this week?
+      </h2>
 
       <article>
-        <img src="imgs/music.jpg" alt="Crowd at a concert with colorful lights" loading="lazy">
-        <p class="label">01 / Music</p>
-        <h3>Your next favorite album.</h3>
+        <img src="imgs/music.jpg"
+             alt="Crowd at a concert with colorful lights"
+             data-alt-en="Crowd at a concert with colorful lights"
+             data-alt-it="Pubblico a un concerto con luci colorate"
+             loading="lazy">
+
+        <p class="label"
+           data-en="01 / Music"
+           data-it="01 / Musica">01 / Music</p>
+
+        <h3 data-en="Your next favorite album."
+            data-it="Il tuo prossimo album preferito.">
+          Your next favorite album.
+        </h3>
       </article>
 
       <article>
-        <img src="imgs/people.jpg" alt="Street style portrait" loading="lazy">
-        <p class="label">02 / People</p>
-        <h3>Everyone’s new It Girl.</h3>
+        <img src="imgs/people.jpg"
+             alt="Street style portrait"
+             data-alt-en="Street style portrait"
+             data-alt-it="Ritratto di street style"
+             loading="lazy">
+
+        <p class="label"
+           data-en="02 / People"
+           data-it="02 / Personaggi">02 / People</p>
+
+        <h3 data-en="Everyone’s new It Girl."
+            data-it="La nuova It Girl del momento.">
+          Everyone’s new It Girl.
+        </h3>
       </article>
 
       <article>
-        <img src="imgs/screen.jpg" alt="Cinema screen in a dark theater" loading="lazy">
-        <p class="label">03 / Screen</p>
-        <h3>Add it to your watchlist.</h3>
+        <img src="imgs/screen.jpg"
+             alt="Cinema screen in a dark theater"
+             data-alt-en="Cinema screen in a dark theater"
+             data-alt-it="Schermo cinematografico in una sala buia"
+             loading="lazy">
+
+        <p class="label"
+           data-en="03 / Screen"
+           data-it="03 / Cinema e TV">03 / Screen</p>
+
+        <h3 data-en="Add it to your watchlist."
+            data-it="Aggiungilo alla tua lista.">
+          Add it to your watchlist.
+        </h3>
       </article>
 
       <article>
-        <img src="imgs/trends.jpg" alt="Colorful fashion accessories" loading="lazy">
-        <p class="label">04 / Trends</p>
-        <h3>It’s giving obsession.</h3>
+        <img src="imgs/trends.jpg"
+             alt="Colorful fashion accessories"
+             data-alt-en="Colorful fashion accessories"
+             data-alt-it="Accessori di moda colorati"
+             loading="lazy">
+
+        <p class="label"
+           data-en="04 / Trends"
+           data-it="04 / Tendenze">04 / Trends</p>
+
+        <h3 data-en="It’s giving obsession."
+            data-it="La tua nuova ossessione.">
+          It’s giving obsession.
+        </h3>
       </article>
+
     </section>
 
-    
-<!-- ========== SECTIONS ========== -->
-<section id="sections">
-  <h2>The sections</h2>
+    <!-- ========== SECTIONS ========== -->
 
-  <article>
-    <a class="section-link" href="pages/sections.html#on-repeat">
-      <h3>On Repeat <span aria-hidden="true">↗</span></h3>
-      <p>New music, albums and weekly playlists.</p>
-    </a>
-  </article>
+    <section id="sections">
 
-  <article>
-    <a class="section-link" href="pages/sections.html#on-screen">
-      <h3>On Screen <span aria-hidden="true">↗</span></h3>
-      <p>Films, series and everything worth watching.</p>
-    </a>
-  </article>
+      <h2 data-en="The sections"
+          data-it="Le rubriche">The sections</h2>
 
-  <article>
-    <a class="section-link" href="pages/sections.html#on-the-shelf">
-      <h3>On the Shelf <span aria-hidden="true">↗</span></h3>
-      <p>Books, new releases and literary discoveries.</p>
-    </a>
-  </article>
+      <article>
+        <a class="section-link" href="pages/sections.html#on-repeat">
+          <h3>On Repeat <span aria-hidden="true">↗</span></h3>
+          <p data-en="New music, albums and weekly playlists."
+             data-it="Nuova musica, album e playlist settimanali.">
+            New music, albums and weekly playlists.
+          </p>
+        </a>
+      </article>
 
-  <article>
-    <a class="section-link" href="pages/sections.html#the-it-list">
-      <h3>The It List <span aria-hidden="true">↗</span></h3>
-      <p>The personalities shaping pop culture.</p>
-    </a>
-  </article>
+      <article>
+        <a class="section-link" href="pages/sections.html#on-screen">
+          <h3>On Screen <span aria-hidden="true">↗</span></h3>
+          <p data-en="Films, series and everything worth watching."
+             data-it="Film, serie e tutto ciò che vale la pena guardare.">
+            Films, series and everything worth watching.
+          </p>
+        </a>
+      </article>
 
-  <article>
-    <a class="section-link" href="pages/sections.html#trend-alert">
-      <h3>Trend Alert <span aria-hidden="true">↗</span></h3>
-      <p>Fashion, beauty and emerging aesthetics.</p>
-    </a>
-  </article>
+      <article>
+        <a class="section-link" href="pages/sections.html#on-the-shelf">
+          <h3>On the Shelf <span aria-hidden="true">↗</span></h3>
+          <p data-en="Books, new releases and literary discoveries."
+             data-it="Libri, nuove uscite e scoperte letterarie.">
+            Books, new releases and literary discoveries.
+          </p>
+        </a>
+      </article>
 
-  <article>
-    <a class="section-link" href="pages/sections.html#under-the-radar">
-      <h3>Under the Radar <span aria-hidden="true">↗</span></h3>
-      <p>Discover the next generation of creative talent.</p>
-    </a>
-  </article>
+      <article>
+        <a class="section-link" href="pages/sections.html#the-it-list">
+          <h3>The It List <span aria-hidden="true">↗</span></h3>
+          <p data-en="The personalities shaping pop culture."
+             data-it="Le personalità che influenzano la cultura pop.">
+            The personalities shaping pop culture.
+          </p>
+        </a>
+      </article>
 
-  <article>
-    <a class="section-link" href="pages/sections.html#internet">
-      <h3>Internet Made Me Do It <span aria-hidden="true">↗</span></h3>
-      <p>Viral moments, memes and internet culture.</p>
-    </a>
-  </article>
+      <article>
+        <a class="section-link" href="pages/sections.html#trend-alert">
+          <h3>Trend Alert <span aria-hidden="true">↗</span></h3>
+          <p data-en="Fashion, beauty and emerging aesthetics."
+             data-it="Moda, beauty e nuove estetiche.">
+            Fashion, beauty and emerging aesthetics.
+          </p>
+        </a>
+      </article>
 
-  <article>
-    <a class="section-link" href="pages/sections.html#current-obsession">
-      <h3>Current Obsession <span aria-hidden="true">↗</span></h3>
-      <p>Our favorite cultural discovery of the week.</p>
-    </a>
-  </article>
-</section>
+      <article>
+        <a class="section-link" href="pages/sections.html#under-the-radar">
+          <h3>Under the Radar <span aria-hidden="true">↗</span></h3>
+          <p data-en="Discover the next generation of creative talent."
+             data-it="Scopri la nuova generazione di talenti creativi.">
+            Discover the next generation of creative talent.
+          </p>
+        </a>
+      </article>
 
-        <!-- ========== VIDEO ========== -->
+      <article>
+        <a class="section-link" href="pages/sections.html#internet">
+          <h3>Internet Made Me Do It <span aria-hidden="true">↗</span></h3>
+          <p data-en="Viral moments, memes and internet culture."
+             data-it="Momenti virali, meme e cultura digitale.">
+            Viral moments, memes and internet culture.
+          </p>
+        </a>
+      </article>
+
+      <article>
+        <a class="section-link" href="pages/sections.html#current-obsession">
+          <h3>Current Obsession <span aria-hidden="true">↗</span></h3>
+          <p data-en="Our favorite cultural discovery of the week."
+             data-it="La nostra scoperta culturale preferita della settimana.">
+            Our favorite cultural discovery of the week.
+          </p>
+        </a>
+      </article>
+
+    </section>
+
+    <!-- ========== VIDEO ========== -->
+
     <section id="video">
-      <h2>Watch of the week</h2>
+
+      <h2 data-en="Watch of the week"
+          data-it="Da guardare questa settimana">
+        Watch of the week
+      </h2>
+
       <p class="label">Current obsession</p>
 
       <div class="av-grid">
 
         <article class="av-card">
+
           <p class="label">Video</p>
-          <h3>Watch on YouTube</h3>
-          <p>The video of the week, straight from the official channel.</p>
-          <a class="button" href="https://youtu.be/wl7uj7n7DoY?si=jigZwwWGd-_oke3W" target="_blank" rel="noopener">Watch</a>
+
+          <h3 data-en="Watch on YouTube"
+              data-it="Guarda su YouTube">
+            Watch on YouTube
+          </h3>
+
+          <p data-en="The video of the week, straight from the official channel."
+             data-it="Il video della settimana, direttamente dal canale ufficiale.">
+            The video of the week, straight from the official channel.
+          </p>
+
+          <a class="button"
+             href="https://youtu.be/wl7uj7n7DoY?si=jigZwwWGd-_oke3W"
+             target="_blank" rel="noopener"
+             data-en="Watch"
+             data-it="Guarda">Watch</a>
+
         </article>
 
         <article class="av-card">
+
           <p class="label">Audio</p>
-          <h3>Listen on Spotify</h3>
-          <p>The playlist to put on repeat this week.</p>
-          <a class="button" href="https://open.spotify.com/playlist/37i9dQZF1DX4JAvHpjipBk?si=af53dddc74494af8" target="_blank" rel="noopener">Listen</a>
+
+          <h3 data-en="Listen on Spotify"
+              data-it="Ascolta su Spotify">
+            Listen on Spotify
+          </h3>
+
+          <p data-en="The playlist to put on repeat this week."
+             data-it="La playlist da ascoltare in loop questa settimana.">
+            The playlist to put on repeat this week.
+          </p>
+
+          <a class="button"
+             href="https://open.spotify.com/playlist/37i9dQZF1DX4JAvHpjipBk?si=af53dddc74494af8"
+             target="_blank" rel="noopener"
+             data-en="Listen"
+             data-it="Ascolta">Listen</a>
+
         </article>
 
         <article class="av-card">
-          <p class="label">Short</p>
-          <h3>See it on TikTok</h3>
-          <p>The clip everyone is talking about.</p>
-          <a class="button" href="https://vm.tiktok.com/ZGd4sHMgx/" target="_blank" rel="noopener">See it</a>
+
+          <p class="label"
+             data-en="Short"
+             data-it="Video breve">Short</p>
+
+          <h3 data-en="See it on TikTok"
+              data-it="Guarda su TikTok">
+            See it on TikTok
+          </h3>
+
+          <p data-en="The clip everyone is talking about."
+             data-it="Il video di cui tutti parlano.">
+            The clip everyone is talking about.
+          </p>
+
+          <a class="button"
+             href="https://vm.tiktok.com/ZGd4sHMgx/"
+             target="_blank" rel="noopener"
+             data-en="See it"
+             data-it="Guarda">See it</a>
+
         </article>
 
       </div>
     </section>
+
     <!-- ========== ABOUT ========== -->
+
     <aside id="about">
-      <h2>Less scrolling, more discovering.</h2>
-      <p>
-        TikTok, Instagram, Spotify, Netflix, Letterboxd, Pinterest: finding what is new means
-        jumping across too many platforms. New Culture Friday brings the most interesting
-        cultural moments of the week into one curated digital destination.
+
+      <h2 data-en="Less scrolling, more discovering."
+          data-it="Meno scroll, più scoperte.">
+        Less scrolling, more discovering.
+      </h2>
+
+      <p data-en="TikTok, Instagram, Spotify, Netflix, Letterboxd, Pinterest: finding what is new means jumping across too many platforms. New Culture Friday brings the most interesting cultural moments of the week into one curated digital destination."
+         data-it="TikTok, Instagram, Spotify, Netflix, Letterboxd, Pinterest: scoprire le novità significa passare da una piattaforma all’altra. New Culture Friday riunisce i momenti culturali più interessanti della settimana in un unico spazio digitale.">
+        TikTok, Instagram, Spotify, Netflix, Letterboxd, Pinterest:
+        finding what is new means jumping across too many platforms.
+        New Culture Friday brings the most interesting cultural moments
+        of the week into one curated digital destination.
       </p>
-      <p>One platform. One weekly drop. Endless new obsessions.</p>
+
+      <p data-en="One platform. One weekly drop. Endless new obsessions."
+         data-it="Una piattaforma. Un appuntamento a settimana. Infinite nuove ossessioni.">
+        One platform. One weekly drop. Endless new obsessions.
+      </p>
+
     </aside>
 
     <!-- ========== NEWSLETTER ========== -->
+
     <section id="newsletter">
-      <h2>You’re not out of the loop, are you?</h2>
-      <p>Get your weekly culture fix. Every Friday, straight to your inbox.</p>
+
+      <h2 data-en="You’re not out of the loop, are you?"
+          data-it="Non vorrai perderti le novità, vero?">
+        You’re not out of the loop, are you?
+      </h2>
+
+      <p data-en="Get your weekly culture fix. Every Friday, straight to your inbox."
+         data-it="Ricevi la tua dose settimanale di cultura. Ogni venerdì, direttamente nella tua casella email.">
+        Get your weekly culture fix. Every Friday, straight to your inbox.
+      </p>
 
       <form>
-        <label for="email">Your email address</label>
-        <input type="email" id="email" name="email" placeholder="Your email address">
-        <button type="submit">I’m in</button>
+
+        <label for="email"
+               data-en="Your email address"
+               data-it="Il tuo indirizzo email">
+          Your email address
+        </label>
+
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Your email address"
+               data-placeholder-en="Your email address"
+               data-placeholder-it="Il tuo indirizzo email">
+
+        <button type="submit"
+                data-en="I’m in"
+                data-it="Ci sto">I’m in</button>
+
       </form>
+
     </section>
 
   </main>
 
-    <!-- ========== FOOTER ========== -->
+  <!-- ========== FOOTER ========== -->
+
   <footer>
-    <p>Stay curious. Stay in the loop.</p>
-    <p>See you next Friday.</p>
+
+    <p data-i18n="footer_1">Stay curious. Stay in the loop.</p>
+    <p data-i18n="footer_2">See you next Friday.</p>
 
     <ul class="social">
       <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
@@ -195,9 +415,15 @@
       <li><a href="https://x.com/" target="_blank" rel="noopener">X</a></li>
       <li><a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a></li>
       <li><a href="https://github.com/clarissaungaro/new-culture-friday" target="_blank" rel="noopener">GitHub</a></li>
-            <li><a href="deck/deck.html">Pitch deck</a></li>
+
+      <li><a href="deck/deck.html"
+             data-en="Pitch deck"
+             data-it="Presentazione">Pitch deck</a></li>
     </ul>
+
   </footer>
+
+  <script src="js/language.js"></script>
 
 </body>
 </html>

@@ -1,1 +1,131 @@
-/* New Culture Friday — main stylesheet (colors and layout come in step 2) */
+/* =========================================================
+   NEW CULTURE FRIDAY — mystyle.css
+   Step 2: color palette, base styles, header and hero
+   ========================================================= */
+
+/* ---------- 1. COLOR PALETTE AND FONTS ---------- */
+:root {
+  --ncf-lime:  #E6F25C;   /* main color: header / hero */
+  --ncf-pink:  #F0C4E0;   /* secondary color: newsletter, details */
+  --ncf-ink:   #121212;   /* text and borders */
+  --ncf-paper: #F8F6F1;   /* page background */
+  --ncf-blue:  #2B4BFF;   /* accent: links and hover */
+
+  --font-title: "Archivo Black", Impact, "Arial Black", sans-serif;
+  --font-body:  "Inter", Arial, Helvetica, sans-serif;
+}
+
+/* ---------- 2. RESET AND BASE ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--ncf-paper);
+  color: var(--ncf-ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-title);
+  font-weight: 400;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+h1 { font-size: clamp(3rem, 10vw, 7rem); }
+h2 { font-size: clamp(1.8rem, 5vw, 3rem); }
+h3 { font-size: 1.3rem; }
+
+a {
+  color: var(--ncf-blue);
+}
+
+/* ---------- 3. HEADER ---------- */
+header {
+  background-color: var(--ncf-lime);
+  border-bottom: 3px solid var(--ncf-ink);
+  padding: 1.5rem 5vw 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand {
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
+}
+
+/* ---------- 4. NAVIGATION ---------- */
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: var(--ncf-ink);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+nav a:hover {
+  color: var(--ncf-blue);
+  text-decoration: underline;
+}
+
+/* ---------- 5. HERO ---------- */
+.hero {
+  flex-basis: 100%;
+  margin-top: 3rem;
+}
+
+.tagline {
+  font-size: 1.25rem;
+  margin-top: 1rem;
+  max-width: 32rem;
+}
+
+.issue {
+  border-top: 2px solid var(--ncf-ink);
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ---------- 6. BUTTON ---------- */
+.button {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.8rem 2rem;
+  background-color: var(--ncf-ink);
+  color: var(--ncf-lime);
+  font-family: var(--font-title);
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 2px solid var(--ncf-ink);
+}
+
+.button:hover {
+  background-color: var(--ncf-blue);
+  border-color: var(--ncf-blue);
+  color: var(--ncf-paper);
+}

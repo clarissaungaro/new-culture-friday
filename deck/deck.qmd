@@ -1,3 +1,4 @@
+
 ---
 title: "New Culture Friday"
 subtitle: "Your weekly culture fix — technical pitch"
@@ -8,7 +9,7 @@ format:
     css: deck.css
     slide-number: true
     transition: fade
-    embed-resources: true
+    embed-resources: false
     title-slide-attributes:
       data-background-color: "#E6F25C"
 ---
@@ -24,7 +25,7 @@ format:
 **One curated weekly drop. Every Friday.**
 
 - Emerging artists, music, films, series, books, fashion and internet phenomena
-- Eight recurring sections plus a "Current Obsession"
+- Eight recurring editorial sections, including "Current Obsession"
 - *Less scrolling, more discovering.*
 
 ## Product tour
@@ -45,21 +46,27 @@ format:
 ```
 Browser
   └── GitHub Pages (static hosting, HTTPS)
-        ├── index.html         landing page
-        ├── mystyle.css        design system
-        ├── pages/about.html   secondary page
-        ├── js/about.js        EN / IT switch
-        ├── imgs/              photos
-        └── deck/              this presentation
+        ├── index.html          landing page
+        ├── mystyle.css         design system
+        ├── pages/
+        │   ├── about.html      project manifesto
+        │   ├── sections.html   editorial content
+        │   └── privacy.html    privacy policy
+        ├── js/
+        │   ├── language.js     EN / IT switch
+        │   └── cookies.js      privacy notice
+        ├── imgs/               visual content
+        └── deck/               technical pitch
 ```
 
 ## Tech stack
 
 | Layer | Choice |
 |---|---|
-| Markup | Semantic HTML5: header, nav, main, section, article, aside, footer |
+| Markup | Semantic HTML5 |
 | Style | CSS3: custom properties, Grid, Flexbox, clamp() |
 | Behaviour | Vanilla JavaScript: DOM, localStorage |
+| Privacy | Informational notice and privacy policy |
 | Media | Photos, YouTube, Spotify and TikTok links |
 | Deck | Quarto + Reveal.js |
 | Workflow | Git, GitHub, GitHub Pages |
@@ -93,37 +100,60 @@ One place to change a color, used everywhere with `var(--ncf-lime)`.
 ## Code: EN / IT switch
 
 ```javascript
-function setLanguage(lang) {
-  document.querySelectorAll("[data-i18n]").forEach(function (el) {
-    el.textContent = translations[lang][el.dataset.i18n];
+document.documentElement.lang = lang;
+
+document.querySelectorAll("[data-en][data-it]")
+  .forEach(function (element) {
+    element.textContent = element.dataset[lang];
   });
-}
+
+localStorage.setItem("ncf-lang", lang);
 ```
 
-Each text has a `data-i18n` key; one object holds both languages.
+- Shared JavaScript across website pages
+- Translation through HTML data attributes and a dictionary
+- Language preference persists across navigation
 
 ## Responsive and accessible
 
-- CSS Grid with `auto-fit` and `minmax()`: cards reflow without media queries
+- CSS Grid with `auto-fit` and `minmax()` for flexible layouts
 - `clamp()` for fluid headlines
 - Alt text on images, labels on inputs, semantic landmarks
 - `loading="lazy"` on images
+- Language buttons with `aria-pressed` attributes
 
-## Marketing integration
+## Privacy by design
 
-- **Email:** weekly Friday newsletter, sign-up form on the landing page
-- **Social:** Instagram, TikTok, Facebook, X, WhatsApp, same palette and same Friday rhythm
-- Planning documents live in the repository, in `marketing/`
+- Informational bilingual privacy notice
+- Dedicated Privacy & Cookie Policy page
+- localStorage remembers language and notice dismissal
+- No first-party advertising or profiling tools implemented
+- Demonstrative newsletter form without active subscription
+- Transparency about external services
+
+## Communication strategy
+
+- Website as the central editorial platform
+- Weekly Friday newsletter
+- Social media for discovery and engagement
+- Consistent visual identity across channels
+
+Newsletter and social media are part of the academic prototype.
 
 ## Roadmap
 
 - Weekly content from a JSON file instead of hand-written HTML
 - Real newsletter back end through a mailing service API
-- Analytics, dark mode, more languages
+- Dedicated social media accounts
+- Privacy-conscious analytics, dark mode, more languages
 
 ## Thank you
 
 - Site: <https://clarissaungaro.github.io/new-culture-friday/>
 - Repository: <https://github.com/clarissaungaro/new-culture-friday>
+
+**Clarissa Ungaro**
+
+University of Milan — Web Communication
 
 *See you next Friday.*

@@ -433,3 +433,85 @@ footer p + p {
 .step h3 {
   margin: 0.5rem 0;
 }
+
+
+/* ========== CLICKABLE SECTIONS ========== */
+
+#sections .section-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+#sections .section-link:hover {
+  opacity: 0.75;
+}
+
+#sections .section-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+#sections .section-link h3 span {
+  display: inline-block;
+  margin-left: 6px;
+  transition: transform 0.2s ease;
+}
+
+#sections .section-link:hover h3 span {
+  transform: translate(3px, -3px);
+}
+
+
+/* ========== WEEKLY EDIT PAGE ========== */
+
+.weekly-edit {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.weekly-edit .editorial-section {
+  display: block;
+  padding: 40px 0;
+  border-bottom: 1px solid currentColor;
+  scroll-margin-top: 30px;
+}
+
+.editorial-section img {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: 20px 0;
+}
+
+.editorial-section h2 {
+  margin-bottom: 20px;
+}
+
+.editorial-section h3 {
+  margin-top: 20px;
+  margin-bottom: 12px;
+}
+
+.editorial-section p {
+  line-height: 1.6;
+}
+
+.editorial-section .button {
+  display: inline-block;
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .weekly-edit {
+    padding: 20px 16px;
+  }
+
+  .weekly-edit .editorial-section {
+    padding: 30px 0;
+  }
+}

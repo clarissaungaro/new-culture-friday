@@ -1,0 +1,129 @@
+---
+title: "New Culture Friday"
+subtitle: "Your weekly culture fix — technical pitch"
+author: "Clarissa Ungaro"
+format:
+  revealjs:
+    theme: simple
+    css: deck.css
+    slide-number: true
+    transition: fade
+    embed-resources: true
+    title-slide-attributes:
+      data-background-color: "#E6F25C"
+---
+
+## The problem
+
+- Culture is scattered across TikTok, Instagram, Spotify, Netflix, Letterboxd and Pinterest
+- Gen Z audience: oversaturated feeds, endless scrolling
+- Result: people miss what actually matters each week
+
+## The solution
+
+**One curated weekly drop. Every Friday.**
+
+- Emerging artists, music, films, series, books, fashion and internet phenomena
+- Eight recurring sections plus a "Current Obsession"
+- *Less scrolling, more discovering.*
+
+## Product tour
+
+| Section | What it covers |
+|---|---|
+| On Repeat | New albums, singles, playlists |
+| On Screen | Films, series, trailers |
+| On the Shelf | New books and authors |
+| The It List | People of the moment |
+| Trend Alert | Fashion, beauty, lifestyle |
+| Under the Radar | Talents before they go mainstream |
+| Internet Made Me Do It | Viral moments and memes |
+| Current Obsession | The pick of the week |
+
+## Architecture
+
+```
+Browser
+  └── GitHub Pages (static hosting, HTTPS)
+        ├── index.html         landing page
+        ├── mystyle.css        design system
+        ├── pages/about.html   secondary page
+        ├── js/about.js        EN / IT switch
+        ├── imgs/              photos
+        └── deck/              this presentation
+```
+
+## Tech stack
+
+| Layer | Choice |
+|---|---|
+| Markup | Semantic HTML5: header, nav, main, section, article, aside, footer |
+| Style | CSS3: custom properties, Grid, Flexbox, clamp() |
+| Behaviour | Vanilla JavaScript: DOM, localStorage |
+| Media | Photos, YouTube, Spotify and TikTok links |
+| Deck | Quarto + Reveal.js |
+| Workflow | Git, GitHub, GitHub Pages |
+
+## Design system
+
+<div class="swatches">
+  <div style="background:#E6F25C">Lime<br>#E6F25C</div>
+  <div style="background:#F0C4E0">Pink<br>#F0C4E0</div>
+  <div style="background:#121212; color:#F8F6F1">Ink<br>#121212</div>
+  <div style="background:#F8F6F1">Paper<br>#F8F6F1</div>
+  <div style="background:#2B4BFF; color:#F8F6F1">Blue<br>#2B4BFF</div>
+</div>
+
+Headlines: **Archivo Black**. Body text: **Inter**.
+
+## Code: design tokens
+
+```css
+:root {
+  --ncf-lime:  #E6F25C;
+  --ncf-pink:  #F0C4E0;
+  --ncf-ink:   #121212;
+  --ncf-paper: #F8F6F1;
+  --ncf-blue:  #2B4BFF;
+}
+```
+
+One place to change a color, used everywhere with `var(--ncf-lime)`.
+
+## Code: EN / IT switch
+
+```javascript
+function setLanguage(lang) {
+  document.querySelectorAll("[data-i18n]").forEach(function (el) {
+    el.textContent = translations[lang][el.dataset.i18n];
+  });
+}
+```
+
+Each text has a `data-i18n` key; one object holds both languages.
+
+## Responsive and accessible
+
+- CSS Grid with `auto-fit` and `minmax()`: cards reflow without media queries
+- `clamp()` for fluid headlines
+- Alt text on images, labels on inputs, semantic landmarks
+- `loading="lazy"` on images
+
+## Marketing integration
+
+- **Email:** weekly Friday newsletter, sign-up form on the landing page
+- **Social:** Instagram, TikTok, Facebook, X, WhatsApp, same palette and same Friday rhythm
+- Planning documents live in the repository, in `marketing/`
+
+## Roadmap
+
+- Weekly content from a JSON file instead of hand-written HTML
+- Real newsletter back end through a mailing service API
+- Analytics, dark mode, more languages
+
+## Thank you
+
+- Site: <https://clarissaungaro.github.io/new-culture-friday/>
+- Repository: <https://github.com/clarissaungaro/new-culture-friday>
+
+*See you next Friday.*

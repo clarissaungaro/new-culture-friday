@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap");
+
+:root {
+  --ncf-lime:  #E6F25C;
+  --ncf-pink:  #F0C4E0;
+  --ncf-ink:   #121212;
+  --ncf-paper: #F8F6F1;
+  --ncf-blue:  #2B4BFF;
+}
+
+.reveal-viewport {
+  background-color: var(--ncf-paper);
+}
+
+.reveal {
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  color: var(--ncf-ink);
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  font-family: "Archivo Black", Impact, "Arial Black", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--ncf-ink);
+}
+
+.reveal a {
+  color: var(--ncf-blue);
+}
+
+.reveal table th {
+  background-color: var(--ncf-ink);
+  color: var(--ncf-lime);
+}
+
+.reveal pre {
+  width: 100%;
+  font-size: 0.6em;
+}
+
+.swatches {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.swatches div {
+  flex: 1;
+  padding: 1.5rem 0.5rem;
+  border: 3px solid var(--ncf-ink);
+  font-size: 0.6em;
+  text-align: center;
+}

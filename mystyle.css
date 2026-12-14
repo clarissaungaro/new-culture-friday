@@ -375,3 +375,61 @@ footer p + p {
 .av-card:nth-of-type(1) { background-color: var(--ncf-pink); }
 .av-card:nth-of-type(2) { background-color: var(--ncf-lime); }
 .av-card:nth-of-type(3) { background-color: var(--ncf-paper); }
+
+
+/* =========================================================
+   Step 5: about page and language switch
+   ========================================================= */
+
+/* ---------- 17. LANGUAGE SWITCH ---------- */
+.lang-switch {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.lang-switch button {
+  padding: 0.5rem 1.2rem;
+  border: 2px solid var(--ncf-ink);
+  background-color: var(--ncf-paper);
+  color: var(--ncf-ink);
+  font-family: var(--font-title);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.lang-switch button:hover {
+  background-color: var(--ncf-pink);
+}
+
+.lang-switch button.active {
+  background-color: var(--ncf-ink);
+  color: var(--ncf-lime);
+}
+
+/* ---------- 18. ABOUT PAGE ---------- */
+.about-text p {
+  max-width: 42rem;
+  margin-top: 1rem;
+  font-size: 1.15rem;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.step {
+  padding: 1.5rem;
+  border: 3px solid var(--ncf-ink);
+  background-color: var(--ncf-pink);
+}
+
+.step:nth-child(2) { background-color: var(--ncf-lime); }
+.step:nth-child(3) { background-color: var(--ncf-paper); }
+
+.step h3 {
+  margin: 0.5rem 0;
+}

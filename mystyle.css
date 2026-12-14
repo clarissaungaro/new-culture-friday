@@ -287,3 +287,91 @@ footer p + p {
   margin-top: 0.5rem;
   color: var(--ncf-pink);
 }
+
+
+/* =========================================================
+   Step 4: images, video and social links
+   ========================================================= */
+
+/* ---------- 13. IMAGES INSIDE THE CARDS ---------- */
+#this-week article {
+  justify-content: flex-start;
+  gap: 0.75rem;
+}
+
+#this-week article img {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+  border: 2px solid var(--ncf-ink);
+  display: block;
+}
+
+/* ---------- 14. VIDEO ---------- */
+#video h2 {
+  margin-bottom: 0.5rem;
+}
+
+.video-frame {
+  aspect-ratio: 16 / 9;
+  max-width: 56rem;
+  margin-top: 1.5rem;
+  border: 3px solid var(--ncf-ink);
+  background-color: var(--ncf-ink);
+}
+
+.video-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* ---------- 15. SOCIAL LINKS IN FOOTER ---------- */
+.social {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.social a {
+  color: var(--ncf-paper);
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  border-bottom: 2px solid var(--ncf-lime);
+}
+
+.social a:hover {
+  color: var(--ncf-lime);
+}
+
+
+/* ---------- 16. AUDIOVISUAL LINK CARDS ---------- */
+.av-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.av-card {
+  padding: 1.5rem;
+  border: 3px solid var(--ncf-ink);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.av-card .button {
+  margin-top: auto;
+}
+
+.av-card:nth-of-type(1) { background-color: var(--ncf-pink); }
+.av-card:nth-of-type(2) { background-color: var(--ncf-lime); }
+.av-card:nth-of-type(3) { background-color: var(--ncf-paper); }

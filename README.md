@@ -132,6 +132,8 @@ The website acts as the central digital destination, supported by a planned news
 
 The newsletter and social media strategy are presented as part of the academic prototype. No active email marketing service or dedicated social media accounts are implemented.
 
+The full plan is available in [marketing/email-and-social-plan.md](marketing/email-and-social-plan.md).
+
 ## Technologies
 
 - HTML5 — website structure and semantic content.
@@ -160,6 +162,8 @@ new-culture-friday/
 │   ├── language.js
 │   ├── cookies.js
 │   └── carousel.js
+├── marketing/
+│   └── email-and-social-plan.md
 ├── pages/
 │   ├── about.html
 │   ├── sections.html
@@ -198,9 +202,9 @@ External platforms and third-party services are subject to their respective priv
 
 ## Image Credits and External Content
 
-All photographs used in New Culture Friday are sourced from
-[Pexels](https://www.pexels.com/) and are stored locally
-in the `imgs/` directory.
+Photographs used in New Culture Friday are sourced from
+[Pexels](https://www.pexels.com/) and [Unsplash](https://unsplash.com/)
+and are stored locally in the `imgs/` directory.
 
 The images are used for illustrative and editorial purposes
 within a non-commercial academic project, subject to the

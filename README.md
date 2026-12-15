@@ -208,7 +208,8 @@ and are stored locally in the `imgs/` directory.
 
 The images are used for illustrative and editorial purposes
 within a non-commercial academic project, subject to the
-[Pexels License](https://www.pexels.com/license/).
+[Pexels License](https://www.pexels.com/license/) and the
+[Unsplash License](https://unsplash.com/license).
 
 Audiovisual content is accessed through external links
 to YouTube, Spotify and TikTok.

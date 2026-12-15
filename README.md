@@ -52,6 +52,11 @@ The project primarily targets Generation Z: digitally connected, culturally curi
 
 - Responsive website design.
 - Consistent visual identity.
+- Self-rotating editorial carousel.
+- Automatic rotation every five seconds.
+- Manual carousel navigation and Play/Pause controls.
+- Responsive carousel layout using CSS Flexbox.
+- Support for reduced-motion preferences.
 - Interactive editorial sections.
 - Internal navigation and external hyperlinks.
 - Access to audiovisual content through external platforms.
@@ -60,6 +65,38 @@ The project primarily targets Generation Z: digitally connected, culturally curi
 - Bilingual privacy notice and Privacy & Cookie Policy.
 - Demonstrative newsletter subscription form.
 - Social media integration through external links.
+
+## Carousel Implementation
+
+The homepage features a self-rotating carousel presenting four
+weekly editorial highlights: Music, People, Screen and Trends.
+
+The carousel combines semantic HTML, CSS Flexbox and Vanilla
+JavaScript without relying on external carousel libraries.
+
+### Layout and Functionality
+
+- CSS Flexbox for horizontal card alignment.
+- CSS transforms and transitions for smooth movement.
+- JavaScript setInterval() for automatic rotation every five seconds.
+- Previous and Next buttons for manual navigation.
+- Play/Pause controls for user-controlled rotation.
+- Dynamic counter displaying the visible cards.
+- Bilingual controls in English and Italian.
+- Responsive layout through CSS media queries.
+- Support for reduced-motion preferences.
+
+### Responsive Behaviour
+
+| Device | Visible Cards |
+| --- | --- |
+| Desktop | 3 |
+| Tablet | 2 |
+| Mobile | 1 |
+
+The carousel preserves the original editorial identity,
+color palette, typography and photographic content.
+
 
 ## Visual Identity
 
@@ -99,7 +136,9 @@ The newsletter and social media strategy are presented as part of the academic p
 
 - HTML5 — website structure and semantic content.
 - CSS3 — visual identity, layout and responsive design.
-- JavaScript — language switching and privacy notice.
+- CSS Flexbox — carousel layout, navigation and component alignment.
+- CSS Grid — editorial sections and audiovisual cards.
+- Vanilla JavaScript — carousel rotation, manual controls, language switching and privacy notice.
 - LocalStorage — browser preference persistence.
 - Quarto and Reveal.js — technical pitch deck.
 - Git — version control.
@@ -119,7 +158,8 @@ new-culture-friday/
 ├── imgs/
 ├── js/
 │   ├── language.js
-│   └── cookies.js
+│   ├── cookies.js
+│   └── carousel.js
 ├── pages/
 │   ├── about.html
 │   ├── sections.html

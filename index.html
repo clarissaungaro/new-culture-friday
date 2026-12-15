@@ -87,7 +87,7 @@
 
   <main>
 
-    <!-- ========== THIS WEEK ========== -->
+        <!-- ========== THIS WEEK: CAROUSEL ========== -->
 
     <section id="this-week">
 
@@ -96,75 +96,117 @@
         What’s in this week?
       </h2>
 
-      <article>
-        <img src="imgs/music.jpg"
-             alt="Crowd at a concert with colorful lights"
-             data-alt-en="Crowd at a concert with colorful lights"
-             data-alt-it="Pubblico a un concerto con luci colorate"
-             loading="lazy">
+      <div class="carousel" id="weekly-carousel">
 
-        <p class="label"
-           data-en="01 / Music"
-           data-it="01 / Musica">01 / Music</p>
+        <div class="carousel-viewport">
 
-        <h3 data-en="Your next favorite album."
-            data-it="Il tuo prossimo album preferito.">
-          Your next favorite album.
-        </h3>
-      </article>
+          <div class="carousel-track">
 
-      <article>
-        <img src="imgs/people.jpg"
-             alt="Street style portrait"
-             data-alt-en="Street style portrait"
-             data-alt-it="Ritratto di street style"
-             loading="lazy">
+            <article>
+              <img src="imgs/music.jpg"
+                   alt="Crowd at a concert with colorful lights"
+                   data-alt-en="Crowd at a concert with colorful lights"
+                   data-alt-it="Pubblico a un concerto con luci colorate"
+                   loading="lazy">
 
-        <p class="label"
-           data-en="02 / People"
-           data-it="02 / Personaggi">02 / People</p>
+              <p class="label"
+                 data-en="01 / Music"
+                 data-it="01 / Musica">01 / Music</p>
 
-        <h3 data-en="Everyone’s new It Girl."
-            data-it="La nuova It Girl del momento.">
-          Everyone’s new It Girl.
-        </h3>
-      </article>
+              <h3 data-en="Your next favorite album."
+                  data-it="Il tuo prossimo album preferito.">
+                Your next favorite album.
+              </h3>
+            </article>
 
-      <article>
-        <img src="imgs/screen.jpg"
-             alt="Cinema screen in a dark theater"
-             data-alt-en="Cinema screen in a dark theater"
-             data-alt-it="Schermo cinematografico in una sala buia"
-             loading="lazy">
+            <article>
+              <img src="imgs/people.jpg"
+                   alt="Street style portrait"
+                   data-alt-en="Street style portrait"
+                   data-alt-it="Ritratto di street style"
+                   loading="lazy">
 
-        <p class="label"
-           data-en="03 / Screen"
-           data-it="03 / Cinema e TV">03 / Screen</p>
+              <p class="label"
+                 data-en="02 / People"
+                 data-it="02 / Personaggi">02 / People</p>
 
-        <h3 data-en="Add it to your watchlist."
-            data-it="Aggiungilo alla tua lista.">
-          Add it to your watchlist.
-        </h3>
-      </article>
+              <h3 data-en="Everyone’s new It Girl."
+                  data-it="La nuova It Girl del momento.">
+                Everyone’s new It Girl.
+              </h3>
+            </article>
 
-      <article>
-        <img src="imgs/trends.jpg"
-             alt="Colorful fashion accessories"
-             data-alt-en="Colorful fashion accessories"
-             data-alt-it="Accessori di moda colorati"
-             loading="lazy">
+            <article>
+              <img src="imgs/screen.jpg"
+                   alt="Cinema screen in a dark theater"
+                   data-alt-en="Cinema screen in a dark theater"
+                   data-alt-it="Schermo cinematografico in una sala buia"
+                   loading="lazy">
 
-        <p class="label"
-           data-en="04 / Trends"
-           data-it="04 / Tendenze">04 / Trends</p>
+              <p class="label"
+                 data-en="03 / Screen"
+                 data-it="03 / Cinema e TV">03 / Screen</p>
 
-        <h3 data-en="It’s giving obsession."
-            data-it="La tua nuova ossessione.">
-          It’s giving obsession.
-        </h3>
-      </article>
+              <h3 data-en="Add it to your watchlist."
+                  data-it="Aggiungilo alla tua lista.">
+                Add it to your watchlist.
+              </h3>
+            </article>
+
+            <article>
+              <img src="imgs/trends.jpg"
+                   alt="Colorful fashion accessories"
+                   data-alt-en="Colorful fashion accessories"
+                   data-alt-it="Accessori di moda colorati"
+                   loading="lazy">
+
+              <p class="label"
+                 data-en="04 / Trends"
+                 data-it="04 / Tendenze">04 / Trends</p>
+
+              <h3 data-en="It’s giving obsession."
+                  data-it="La tua nuova ossessione.">
+                It’s giving obsession.
+              </h3>
+            </article>
+
+          </div>
+
+        </div>
+
+        <!-- Carousel controls -->
+
+        <div class="carousel-controls">
+
+          <button type="button"
+                  id="carousel-prev"
+                  data-en="← Previous"
+                  data-it="← Precedente">
+            ← Previous
+          </button>
+
+          <span id="carousel-counter">01 / 04</span>
+
+          <button type="button"
+                  id="carousel-next"
+                  data-en="Next →"
+                  data-it="Successiva →">
+            Next →
+          </button>
+
+          <button type="button"
+                  id="carousel-toggle"
+                  data-en="Pause"
+                  data-it="Pausa">
+            Pause
+          </button>
+
+        </div>
+
+      </div>
 
     </section>
+
 
     <!-- ========== SECTIONS ========== -->
 
@@ -426,6 +468,7 @@
 
   <script src="js/language.js"></script>
   <script src="js/cookies.js"></script>
+  <script src="js/carousel.js"></script>
 
 
 </body>

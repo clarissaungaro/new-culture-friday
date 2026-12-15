@@ -30,6 +30,9 @@ format:
 
 ## Product tour
 
+**Homepage:** self-rotating carousel featuring Music, People, Screen and Trends.
+**Editorial content:** eight recurring sections.
+
 | Section | What it covers |
 |---|---|
 | On Repeat | New albums, singles, playlists |
@@ -54,7 +57,8 @@ Browser
         │   └── privacy.html    privacy policy
         ├── js/
         │   ├── language.js     EN / IT switch
-        │   └── cookies.js      privacy notice
+        │   ├── cookies.js      privacy notice
+        │   └── carousel.js     automatic rotation
         ├── imgs/               visual content
         └── deck/               technical pitch
 ```
@@ -65,7 +69,7 @@ Browser
 |---|---|
 | Markup | Semantic HTML5 |
 | Style | CSS3: custom properties, Grid, Flexbox, clamp() |
-| Behaviour | Vanilla JavaScript: DOM, localStorage |
+| Behaviour | Vanilla JavaScript: DOM, localStorage, carousel |
 | Privacy | Informational notice and privacy policy |
 | Media | Photos, YouTube, Spotify and TikTok links |
 | Deck | Quarto + Reveal.js |
@@ -114,13 +118,55 @@ localStorage.setItem("ncf-lang", lang);
 - Translation through HTML data attributes and a dictionary
 - Language preference persists across navigation
 
+## Code: CSS Flexbox
+
+```css
+.carousel-track {
+  display: flex;
+  gap: 1.5rem;
+  transition: transform 0.6s ease-in-out;
+}
+
+.carousel-track > article {
+  flex: 0 0 calc((100% - 3rem) / 3);
+}
+```
+
+- Horizontal alignment of editorial cards
+- Flexible card dimensions and consistent spacing
+- Responsive layout: 3 cards on desktop, 2 on tablet, 1 on mobile
+- Original visual identity preserved
+
+## Code: self-rotating carousel
+
+```javascript
+function nextSlide() {
+  currentIndex++;
+
+  if (currentIndex > maxIndex()) {
+    currentIndex = 0;
+  }
+
+  updateCarousel();
+}
+```
+
+- Automatic rotation through `setInterval(nextSlide, 5000)`
+- Horizontal movement through CSS `translateX()`
+- Previous, Next and Play/Pause controls
+- Bilingual interface and dynamic counter
+
+
 ## Responsive and accessible
 
-- CSS Grid with `auto-fit` and `minmax()` for flexible layouts
+- CSS Grid for editorial sections and audiovisual cards
+- CSS Flexbox for carousel, navigation and component alignment
+- Media queries for responsive carousel layout
 - `clamp()` for fluid headlines
-- Alt text on images, labels on inputs, semantic landmarks
-- `loading="lazy"` on images
+- Alt text, semantic landmarks and form labels
+- Manual carousel controls and reduced-motion support
 - Language buttons with `aria-pressed` attributes
+
 
 ## Privacy by design
 

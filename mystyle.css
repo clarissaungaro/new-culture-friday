@@ -149,14 +149,116 @@ main aside {
 }
 
 /* ---------- 8. THIS WEEK (4 big cards) ---------- */
+
 #this-week {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  display: flex;
+  flex-direction: column;
   gap: 1.5rem;
+  min-width: 0;
 }
 
-#this-week h2 {
-  grid-column: 1 / -1;
+/* Carousel container */
+
+.carousel {
+  width: 100%;
+  min-width: 0;
+}
+
+.carousel-viewport {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Horizontal Flexbox track */
+
+.carousel-track {
+  display: flex;
+  gap: 1.5rem;
+  transition: transform 0.6s ease-in-out;
+}
+
+.carousel-track > article {
+  flex: 0 0 calc((100% - 3rem) / 3);
+  min-width: 0;
+}
+
+/* Carousel controls */
+
+.carousel-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.carousel-controls button {
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--ncf-ink);
+  background-color: var(--ncf-paper);
+  color: var(--ncf-ink);
+  font-family: var(--font-title);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.carousel-controls button:hover {
+  background-color: var(--ncf-pink);
+}
+
+.carousel-controls button:focus-visible {
+  outline: 3px solid var(--ncf-blue);
+  outline-offset: 3px;
+}
+
+#carousel-toggle {
+  background-color: var(--ncf-ink);
+  color: var(--ncf-lime);
+}
+
+#carousel-toggle:hover {
+  background-color: var(--ncf-blue);
+  color: var(--ncf-paper);
+}
+
+#carousel-counter {
+  font-family: var(--font-title);
+  font-size: 0.85rem;
+}
+
+/* Tablet: two visible cards */
+
+@media (max-width: 900px) {
+  .carousel-track > article {
+    flex-basis: calc((100% - 1.5rem) / 2);
+  }
+}
+
+/* Mobile: one visible card */
+
+@media (max-width: 600px) {
+  .carousel-track > article {
+    flex-basis: 100%;
+  }
+
+  .carousel-controls {
+    gap: 0.5rem;
+  }
+
+  .carousel-controls button {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.7rem;
+  }
+}
+
+/* Accessibility: reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track {
+    transition: none;
+  }
 }
 
 #this-week article {

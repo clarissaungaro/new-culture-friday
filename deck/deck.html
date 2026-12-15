@@ -231,6 +231,7 @@ Clarissa Ungaro
 </section>
 <section id="product-tour" class="slide level2">
 <h2>Product tour</h2>
+<p><strong>Homepage:</strong> self-rotating carousel featuring Music, People, Screen and Trends. <strong>Editorial content:</strong> eight recurring sections.</p>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -286,7 +287,8 @@ Clarissa Ungaro
         │   └── privacy.html    privacy policy
         ├── js/
         │   ├── language.js     EN / IT switch
-        │   └── cookies.js      privacy notice
+        │   ├── cookies.js      privacy notice
+        │   └── carousel.js     automatic rotation
         ├── imgs/               visual content
         └── deck/               technical pitch</code></pre>
 </section>
@@ -310,7 +312,7 @@ Clarissa Ungaro
 </tr>
 <tr class="odd">
 <td>Behaviour</td>
-<td>Vanilla JavaScript: DOM, localStorage</td>
+<td>Vanilla JavaScript: DOM, localStorage, carousel</td>
 </tr>
 <tr class="even">
 <td>Privacy</td>
@@ -379,13 +381,51 @@ Blue<br>#2B4BFF
 <li>Language preference persists across navigation</li>
 </ul>
 </section>
+<section id="code-css-flexbox" class="slide level2">
+<h2>Code: CSS Flexbox</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource css number-lines code-with-copy"><code class="sourceCode css"><span id="cb4-1"><a href="" aria-label="1"></a><span class="fu">.carousel-track</span> {</span>
+<span id="cb4-2"><a href="" aria-label="2"></a>  <span class="kw">display</span><span class="ch">:</span> <span class="dv">flex</span><span class="op">;</span></span>
+<span id="cb4-3"><a href="" aria-label="3"></a>  <span class="kw">gap</span><span class="ch">:</span> <span class="dv">1.5</span><span class="dt">rem</span><span class="op">;</span></span>
+<span id="cb4-4"><a href="" aria-label="4"></a>  <span class="kw">transition</span><span class="ch">:</span> <span class="dv">transform 0.6</span><span class="dt">s</span> <span class="dv">ease-in-out</span><span class="op">;</span></span>
+<span id="cb4-5"><a href="" aria-label="5"></a>}</span>
+<span id="cb4-6"><a href="" aria-label="6"></a></span>
+<span id="cb4-7"><a href="" aria-label="7"></a><span class="fu">.carousel-track</span> <span class="op">&gt;</span> article {</span>
+<span id="cb4-8"><a href="" aria-label="8"></a>  <span class="kw">flex</span><span class="ch">:</span> <span class="dv">0</span> <span class="dv">0</span> <span class="fu">calc(</span>(<span class="dv">100</span><span class="dt">%</span> <span class="op">-</span> <span class="dv">3</span><span class="dt">rem</span>) <span class="op">/</span> <span class="dv">3</span><span class="fu">)</span><span class="op">;</span></span>
+<span id="cb4-9"><a href="" aria-label="9"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li>Horizontal alignment of editorial cards</li>
+<li>Flexible card dimensions and consistent spacing</li>
+<li>Responsive layout: 3 cards on desktop, 2 on tablet, 1 on mobile</li>
+<li>Original visual identity preserved</li>
+</ul>
+</section>
+<section id="code-self-rotating-carousel" class="slide level2">
+<h2>Code: self-rotating carousel</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource javascript number-lines code-with-copy"><code class="sourceCode javascript"><span id="cb5-1"><a href="" aria-label="1"></a><span class="kw">function</span> <span class="fu">nextSlide</span>() {</span>
+<span id="cb5-2"><a href="" aria-label="2"></a>  currentIndex<span class="op">++;</span></span>
+<span id="cb5-3"><a href="" aria-label="3"></a></span>
+<span id="cb5-4"><a href="" aria-label="4"></a>  <span class="cf">if</span> (currentIndex <span class="op">&gt;</span> <span class="fu">maxIndex</span>()) {</span>
+<span id="cb5-5"><a href="" aria-label="5"></a>    currentIndex <span class="op">=</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb5-6"><a href="" aria-label="6"></a>  }</span>
+<span id="cb5-7"><a href="" aria-label="7"></a></span>
+<span id="cb5-8"><a href="" aria-label="8"></a>  <span class="fu">updateCarousel</span>()<span class="op">;</span></span>
+<span id="cb5-9"><a href="" aria-label="9"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li>Automatic rotation through <code>setInterval(nextSlide, 5000)</code></li>
+<li>Horizontal movement through CSS <code>translateX()</code></li>
+<li>Previous, Next and Play/Pause controls</li>
+<li>Bilingual interface and dynamic counter</li>
+</ul>
+</section>
 <section id="responsive-and-accessible" class="slide level2">
 <h2>Responsive and accessible</h2>
 <ul>
-<li>CSS Grid with <code>auto-fit</code> and <code>minmax()</code> for flexible layouts</li>
+<li>CSS Grid for editorial sections and audiovisual cards</li>
+<li>CSS Flexbox for carousel, navigation and component alignment</li>
+<li>Media queries for responsive carousel layout</li>
 <li><code>clamp()</code> for fluid headlines</li>
-<li>Alt text on images, labels on inputs, semantic landmarks</li>
-<li><code>loading="lazy"</code> on images</li>
+<li>Alt text, semantic landmarks and form labels</li>
+<li>Manual carousel controls and reduced-motion support</li>
 <li>Language buttons with <code>aria-pressed</code> attributes</li>
 </ul>
 </section>
